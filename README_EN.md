@@ -2,7 +2,7 @@
 
 A sleek Electron desktop application to monitor usage quotas for AI coding assistants.
 
-![License](https://img.shields.io/badge/license-MIT-blue.svg)
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
 
 English | **[中文](./README.md)**
 
@@ -79,4 +79,4 @@ quota-dashboard/
 
 ## License
 
-MIT © [exposir](https://github.com/exposir)
+[MITNC-1.1](LICENSE) © [exposir](https://github.com/exposir)

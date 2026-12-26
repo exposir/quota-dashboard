@@ -79,4 +79,4 @@ quota-dashboard/
 
 ## 许可证
 
-MIT © [exposir](https://github.com/exposir)
+[MITNC-1.1](LICENSE) © [exposir](https://github.com/exposir)
