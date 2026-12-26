@@ -2,7 +2,7 @@
 
 监控 AI 代码助手使用配额的 Electron 桌面应用。
 
-![License](https://img.shields.io/badge/license-MIT-blue.svg)
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
 
 **[English](./README_EN.md)** | 中文
 
